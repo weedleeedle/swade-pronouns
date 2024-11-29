@@ -1,5 +1,4 @@
 *.lock
 .idea
 node_modules
-plugins
 dist
