@@ -29,7 +29,7 @@ export default defineConfig({
                 common: './src/init.ts',
             },
             output: {
-                entryFileNames: 'module-name-here.js'
+                entryFileNames: 'swade-pronouns.js'
             }
         },
         outDir: 'dist',
