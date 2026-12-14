@@ -27,7 +27,7 @@
     ]
   },
   "esmodules": [
-    "scripts/swade-pronouns.mjs"
+    "swade-pronouns.js"
   ],
   "styles": [
     {

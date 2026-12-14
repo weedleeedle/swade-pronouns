@@ -1,1 +1,4 @@
-console.log('Hello, Module!')
+Hooks.once("init", () => {
+    console.log('Hello, Module!');
+});
+
