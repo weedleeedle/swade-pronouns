@@ -11,7 +11,8 @@
     ],
     "compatibility": {
         "minimum": "10.0",
-        "verified": "13.351"
+        "verified": "13.351",
+        "maximum": "13"
     },
     "relationships": {
         "systems": [{
