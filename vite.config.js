@@ -1,5 +1,8 @@
 import { defineConfig } from 'vite';
-import {copySrcFile, copySrcFolder, copyDistToWindowsAppdata} from "./utils/build-utils";
+import {copySrcFile, copySrcFolder, copyDistToFoundryDir} from "./utils/build-utils";
+import dotenv from 'dotenv';
+
+dotenv.config();
 
 function fileMarkerPlugin() {
     return {
@@ -36,10 +39,9 @@ function moduleCopyPlugin() {
                 copySrcFolder('src/styles');
                 copySrcFolder('src/lang');
 
-                // Uncomment the next line if you want Vite to 
-                // automatically copy the built module to your Foundry appdata directory.
-                
-                // copyDistToWindowsAppdata('module-name-here');
+                // Set FOUNDRY_DATA_DIR in .env to your foundry data location (everything before Data/)
+                copyDistToFoundryDir("swade-pronouns", process.env.FOUNDRY_DATA_DIR);
+
             }, 1000)
         }
     }
