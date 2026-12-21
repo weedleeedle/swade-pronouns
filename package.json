@@ -15,6 +15,9 @@
   "devDependencies": {
     "dotenv": "^18.0.10",
     "fs-extra": "^11.2.0",
-    "fvtt-types": "github:League-of-Foundry-Developers/foundry-vtt-types#main"
+    "fvtt-types": "github:League-of-Foundry-Developers/foundry-vtt-types#14_371"
+  },
+  "allowScripts": {
+    "github:League-of-Foundry-Developers/foundry-vtt-types#2a035d6b6b34f1897125043fb5b6796c400243b3": true
   }
 }
