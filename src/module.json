@@ -34,6 +34,13 @@
       "src": "styles/swade-pronouns.css"
     }
   ],
+  "languages": [
+      {
+          "lang": "en",
+          "name": "English",
+          "path": "lang/en.json"
+      }
+  ],
   "url": "https://github.com/ViperZer0/swade-pronouns",
   "manifest": "https://raw.githubusercontent.com/ViperZer0/swade-pronouns/main/module.json",
   "download": "https://github.com/ViperZer0/swade-pronouns/archive/main.zip",
