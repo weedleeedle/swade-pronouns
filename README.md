@@ -11,7 +11,7 @@ in Foundry VTT. That's it!
 In Foundry, click "Install Module" then copy the link to the
 manifest/module.json:
 
-https://raw.githubusercontent.com/ViperZer0/swade-pronouns/main/module.json
+https://raw.githubusercontent.com/Weedleeedle/swade-pronouns/releases/latest/download/module.json
 
 Enable the module in any world. That's it! You should now see the new 
 field appear on player character sheets.
