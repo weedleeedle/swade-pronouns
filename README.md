@@ -5,9 +5,6 @@ in Foundry VTT. That's it!
 ![Image of SWADE Character Sheet with added pronoun box](./example.png)
 
 # Known Issues
-- Closing a character sheet with the pronoun box still selected doesn't save the
-  field. You have to click off the pronoun box *then* close the character sheet.
-- No localization yet.
 
 # Installation
 
@@ -38,6 +35,15 @@ depends on it.
 
 # Changelog
 
+## 1.0.0 - 2026-12-27
+
+- Updated to Foundry v14 and SWADE version 6.0.4
+
+This is a breaking change with previous versions of Foundry and SWADE; the module now
+uses Foundry's DataModel API and so will no longer work with older versions of Foundry
+
+- Localization support has been added
+
 ## 0.9.2 - 2025-01-12
 
 - Tested and verified compatibility with Foundry version 13 and SWADE version 5.1.0
@@ -47,3 +53,5 @@ depends on it.
 ### Fixed
 - Fixed issue where players could only see pronouns for character sheets they
   owned.
+- Localization support has been added
+- Sheet will now update even if the document is closed in an atypical way

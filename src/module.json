@@ -2,17 +2,17 @@
   "id": "swade-pronouns",
   "title": "SWADE Pronouns",
   "description": "<p>Adds a pronouns field in SWADE player character sheets</p>",
-  "version": "0.9.2",
+  "version": "1.0.0",
   "authors": [
     {
-      "name": "ViperZer0",
-      "url": "https://github.com/viperzer0/",
+      "name": "Weedleeedle",
+      "url": "https://github.com/Weedleeedle/",
       "flags": {}
     }
   ],
   "compatibility": {
-    "minimum": "10.0",
-    "verified": "13.351"
+    "minimum": "14.0",
+    "verified": "14.371"
   },
   "relationships": {
     "systems": [
@@ -21,7 +21,7 @@
         "type": "system",
         "manifest": "https://gitlab.com/peginc/swade/-/releases/v3.0.6/downloads/system.json",
         "compatibility": {
-          "verified": "5.1.0"
+          "verified": "6.0.4"
         }
       }
     ]
@@ -41,9 +41,9 @@
           "path": "lang/en.json"
       }
   ],
-  "url": "https://github.com/ViperZer0/swade-pronouns",
-  "manifest": "https://raw.githubusercontent.com/ViperZer0/swade-pronouns/main/module.json",
-  "download": "https://github.com/ViperZer0/swade-pronouns/archive/main.zip",
+  "url": "https://github.com/Weedleeedle/swade-pronouns",
+  "manifest": "https://raw.githubusercontent.com/Weedleeedle/swade-pronouns/main/module.json",
+  "download": "https://github.com/Weedleeedle/swade-pronouns/archive/main.zip",
   "readme": "./README.md",
   "flags": {}
 }
