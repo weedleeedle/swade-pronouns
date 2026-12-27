@@ -8,8 +8,15 @@ Hooks.once("init", () => {
     console.log(data_model.schema);
 });
 
-Hooks.on("preRenderSwadeActorSheetV2", (app: ApplicationV2, context, options) => {
-	//Idk how to work with data models here!!
+Hooks.on("renderSwadeActorSheetV2", (app: ApplicationV2, element: HTMLElement, context, options) => {
+    console.log(app);
+    console.log(element);
+    let pronounsField = app.options.document.getFieldForProperty("system.details.pronouns");
+    // The first header we find is the character header
+    let header = element.getElementsByClassName("header")[0];
+    let pronounFieldContainer = document.createRange().createContextualFragment('<span class="gridcell character-detail pronouns" data-tooltip=Pronouns"><label class="sr-only">Pronouns</label></span>');
+    pronounFieldContainer.firstChild.appendChild(pronounsField.toInput({ placeholder: "Pronouns" }));
+    header.appendChild(pronounFieldContainer);
 });
 
 
